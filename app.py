@@ -13,8 +13,8 @@ st.set_page_config(page_title="AI Fuel Predictor", page_icon="⛽", layout="cent
 @st.cache_resource
 def load_model():
     BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-    MODEL_PATH = os.path.join(BASE_DIR, "model", "model_fuel.pkl")
-    SCALER_PATH = os.path.join(BASE_DIR, "model", "scaler.pkl")
+    MODEL_PATH = os.path.join(BASE_DIR, "model_fuel.pkl")
+    SCALER_PATH = os.path.join(BASE_DIR, "scaler.pkl")
     
     try:
         model = joblib.load(MODEL_PATH)
